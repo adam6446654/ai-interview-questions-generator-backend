@@ -1,7 +1,3 @@
-# Contributing
-
-Thanks for helping build a privacy-first interview preparation tool.
-
 ## Ground rules
 
 - **Never commit real credentials.** API keys, secrets, and real user
