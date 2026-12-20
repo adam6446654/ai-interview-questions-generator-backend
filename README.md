@@ -1,4 +1,4 @@
-# neenja-ai-interview-questions-generator-backend
+# ai-interview-questions-generator-backend
 
 Free, privacy-first **AI Interview Questions Generator** backend. It turns a
 role title, a job description, an optional resume, and optional company
@@ -6,9 +6,6 @@ context into grounded, diverse, seniority-aware interview questions — for
 **candidate prep** (know what to expect and how to prepare) and for
 **interviewers** (plan a structured round). It never scripts live answers and
 contains no live-interview cueing functionality of any kind.
-
-> **Repository note:** `HADO564/neenja-ai-tools` is a separate repository and
-> is **not** modified by this project. This service is standalone.
 
 ## Why it is different
 
@@ -100,6 +97,3 @@ refuses to boot without `ALLOWED_ORIGINS`, a real `QUESTION_ID_SECRET`,
 See [CONTRIBUTING.md](CONTRIBUTING.md); contributors are listed in
 [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
-## License
-
-Proprietary — © neenja. All rights reserved.
